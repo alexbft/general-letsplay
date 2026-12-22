@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>Летсплеи по «Генералу»</title>
+<meta name="description" content="Два отчёта о партиях в старую стратегию «Генерал 4.5h» на уровне «Эксперт», сыгранных ботом.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=PT+Sans+Narrow:wght@400;700&family=PT+Serif:ital,wght@0,400;0,700;1,400&display=swap">
+<style>
+/* Одна колонка текста, снимки в родном размере 640 px, год стоит в начале каждой части.
+   Цвета взяты из игры: розовая Аргентина, серо-синий фон окон. */
+:root{
+  --paper:#eef1f5; --ink:#1d2430; --muted:#566274; --line:#c3ccd8; --accent:#a3238f; --panel:#e0e6ee;
+  --display:"PT Sans Narrow","Arial Narrow",Arial,sans-serif;
+  --body:"PT Serif",Georgia,"Times New Roman",serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --paper:#171c25; --ink:#dfe4ec; --muted:#9aa6b8; --line:#364152; --accent:#ff94f2; --panel:#212835; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --paper:#171c25; --ink:#dfe4ec; --muted:#9aa6b8; --line:#364152; --accent:#ff94f2; --panel:#212835; color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.125rem/1.6 var(--body)}
+main{max-width:672px;margin:0 auto;padding:40px 16px 72px}
+h1,h2{font-family:var(--display);font-weight:700;line-height:1.1;text-wrap:balance;margin:0}
+h1{font-size:clamp(2.2rem,8vw,3.2rem)}
+h2{font-size:1.85rem;margin:56px 0 16px;padding-top:16px;border-top:3px solid var(--accent)}
+h2 span{color:var(--accent)}
+p{margin:0 0 1.1em}
+.lead{font-size:1.2rem;margin:14px 0 24px}
+dl{display:grid;grid-template-columns:auto 1fr;gap:4px 20px;margin:0 0 28px;padding:16px 20px;background:var(--panel);font-family:var(--display);font-size:1.1rem;line-height:1.35}
+dt{color:var(--muted)} dd{margin:0}
+img{display:block;width:100%;max-width:640px;height:auto;margin:26px auto;border:1px solid var(--line)}
+blockquote{margin:0 0 1.1em;padding:12px 20px;background:var(--panel);font-family:var(--display);font-size:1.25rem;line-height:1.35}
+.tbl{overflow-x:auto;margin:0 0 1.4em}
+table{border-collapse:collapse;width:100%;font-family:var(--display);font-size:1.1rem;font-variant-numeric:tabular-nums}
+th,td{padding:6px 10px;text-align:right;border-bottom:1px solid var(--line);white-space:nowrap}
+th{color:var(--muted);font-weight:400}
+.note{color:var(--muted);font-size:1rem}
+a{color:var(--accent)}
+.nav{font-family:var(--display);font-size:1.1rem}
+</style>
+</head>
+<body>
+<main>
+<h1>Летсплеи по «Генералу»</h1>
+<p class="lead">Две партии в «Генерал 4.5h»: Эксперт, 19 соперников, Аргентина в углу карты.</p>
+<h2><a href="baytov/">Дневник маршала Байтова</a></h2>
+<a href="baytov/"><img src="baytov/shots/081_3brd.png" width="640" height="480" alt="Снимок из партии"></a>
+<p>Семьдесят лет учёбы, двенадцать лет войны и гражданский Ландаун, который всё время убегает. Победа на 82-м году.</p>
+
+<h2><a href="klinov/">Дневник маршала Клинова</a></h2>
+<a href="klinov/"><img src="klinov/shots/088_3brd.png" width="640" height="480" alt="Снимок из партии"></a>
+<p>Академия генералов, двадцатичасовая ничья и приказ «Наступать свиньей». Победа на 90-м году.</p>
+
+<p class="note">Обе партии сыграл бот, который смотрит только на экран и сам нажимает кнопки. Рассказы написал Claude по снимкам и журналам партий.</p>
+</main>
+</body>
+</html>
